@@ -714,3 +714,56 @@ a {
     grid-template-columns: 1fr;
   }
 }
+
+
+/* Certification button and pending-file states */
+.certificate-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 46px;
+    padding: 12px 20px;
+    background: var(--primary);
+    color: #0b1120;
+    border: 1px solid var(--primary);
+    border-radius: 9px;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 0.045em;
+    text-align: center;
+    transition: background-color 0.2s ease, color 0.2s ease,
+        border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.certificate-btn:hover {
+    background: #b5ffdf;
+    color: #0b1120;
+    border-color: #b5ffdf;
+    transform: translateY(-2px);
+    box-shadow: 0 7px 20px rgba(100, 255, 190, 0.16);
+}
+
+.certificate-btn:focus-visible {
+    outline: 3px solid #ffffff;
+    outline-offset: 3px;
+}
+
+.certificate-file-pending {
+    margin-top: 12px;
+    font-size: 12px;
+    color: var(--muted);
+    font-style: italic;
+}
+
+@media (max-width: 600px) {
+    .certificate-btn {
+        width: 100%;
+        min-height: 48px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .certificate-btn {
+        transition: none;
+    }
+}
