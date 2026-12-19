@@ -767,3 +767,42 @@ a {
         transition: none;
     }
 }
+
+
+/* Certification previews and completed credential states */
+.cert-card .cert-preview {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    object-fit: contain;
+    margin: 16px 0 12px;
+    padding: 8px;
+    background: #f8fafc;
+    border: 1px solid rgba(148, 163, 184, 0.28);
+    border-radius: 9px;
+}
+
+.cert-card .cert-credential {
+    overflow-wrap: anywhere;
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+.cert-card .project-status.completed {
+    color: #a7f3d0;
+    background: rgba(52, 211, 153, 0.13);
+    border: 1px solid rgba(52, 211, 153, 0.28);
+}
+
+.cert-card .certificate-btn {
+    display: inline-flex;
+    margin-top: 12px;
+    text-transform: none;
+    letter-spacing: normal;
+}
+
+@media (max-width: 600px) {
+    .cert-card .cert-preview {
+        aspect-ratio: 4 / 3;
+    }
+}
