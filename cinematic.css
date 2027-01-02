@@ -10,7 +10,7 @@ h1,h2,h3{font-family:'Space Grotesk',Inter,sans-serif}
 .js .rv{opacity:0;transform:perspective(900px) translateY(36px) rotateX(7deg);transition:opacity .8s,transform .8s cubic-bezier(.2,.8,.2,1)}
 .js .rv.in{opacity:1;transform:none}
 .hero h1,.hero h3{animation:wipe 1.2s both}
-.hero img{animation:reveal 1.6s .2s both;translate:0 var(--py,0)}
+.hero img{animation:reveal 1.6s .2s both;translate:none!important}
 .hero img{box-shadow:0 30px 80px #000a,0 0 60px #64ffbe22}
 .nav-links a.here{color:#64FFBE;text-decoration:underline;text-underline-offset:6px}
 @keyframes wipe{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
