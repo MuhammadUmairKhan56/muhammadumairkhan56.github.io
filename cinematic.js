@@ -17,13 +17,12 @@ function draw(ms){const t=ms/1600;g.clearRect(0,0,W,H);g.strokeStyle=g.fillStyle
   else if(i){g.beginPath();g.moveTo(...pts[i-1]);g.lineTo(...p);g.stroke()}}
  if(!still)requestAnimationFrame(draw)}
 draw(0);
-const img=d.querySelector('.hero img');
 const scroll=()=>{const max=d.documentElement.scrollHeight-innerHeight;bar.style.transform=`scaleX(${max?scrollY/max:0})`;
  let cur='home';for(const id in tint){const s=d.getElementById(id);if(s&&s.getBoundingClientRect().top<innerHeight*.5)cur=id}
  if(cur!==mode){mode=cur;still&&draw(0)}
  d.documentElement.style.backgroundColor=tint[cur];
  d.querySelectorAll('.nav-links a').forEach(a=>a.classList.toggle('here',a.hash==='#'+cur));
- if(img&&!still)img.style.setProperty('--py',Math.min(scrollY*.08,40)+'px')};
+};
 addEventListener('scroll',scroll,{passive:true});scroll();
 if('IntersectionObserver'in window&&!still){d.documentElement.classList.add('js');
  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.1});
